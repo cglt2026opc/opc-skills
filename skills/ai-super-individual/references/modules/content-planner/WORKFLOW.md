@@ -188,3 +188,7 @@ description: 多平台内容矩阵规划，对应《AI超级个体》第五章�
 ## 下一步资源（按需）
 
 完成内容规划后，需要公众号、短视频、GEO 或品牌建设参考时，可读取 [knowledge-explorer](../knowledge-explorer/WORKFLOW.md)，传入 scene=`content-planner`、当前行动、行业和已有关键词。先交付本模块核心结果；仅推荐 1～3 项直接相关资源。无匹配、已有同等资料或用户不需要时跳过，不机械附加网站链接。
+
+## 外部OPC实战手册补充（按需）
+
+用户需要客户问题选题、内容复用与线索漏斗时，读取 [外部手册配方](../../resources/OPC-BUSINESS-PLAYBOOK.md) 的第3—4节；GEO可见度任务另读 [GEO实操](../../resources/OPC-GEO-PLAYBOOK.md)。只用相关部分，区分外部方法、操作定义与用户实证；不强制扩展当前交付。
